@@ -13,10 +13,19 @@
 		21080FF6259D81860083C7C9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 21080FF4259D81860083C7C9 /* Main.storyboard */; };
 		21080FF8259D81890083C7C9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21080FF7259D81890083C7C9 /* Assets.xcassets */; };
 		21080FFB259D81890083C7C9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 21080FF9259D81890083C7C9 /* LaunchScreen.storyboard */; };
+		21117019259DB3BD0030B0C9 /* NewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21117018259DB3BD0030B0C9 /* NewViewController.swift */; };
+		2121B29C25A54BAE0033F86B /* AutoSinsaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2121B29B25A54BAE0033F86B /* AutoSinsaViewController.swift */; };
+		2121B2A225A54F920033F86B /* VisionObjectRecognitionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2121B2A125A54F920033F86B /* VisionObjectRecognitionViewController.swift */; };
+		21C28B38259EF78000A321E1 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21C28B37259EF78000A321E1 /* HomeViewController.swift */; };
+		21C28B3E259F368100A321E1 /* Stroke-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 21C28B3D259F368100A321E1 /* Stroke-Bold.otf */; };
+		21C28B41259F3D4300A321E1 /* PointViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21C28B40259F3D4300A321E1 /* PointViewController.swift */; };
+		21C28B44259F424100A321E1 /* RankViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21C28B43259F424100A321E1 /* RankViewController.swift */; };
+		21C28B4725A0722F00A321E1 /* SelectSeibetuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21C28B4625A0722F00A321E1 /* SelectSeibetuViewController.swift */; };
+		21E8425425A1B1E9003E8945 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E8425325A1B1E9003E8945 /* SettingsViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		21080FEB259D81860083C7C9 /* Skate-sinsa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Skate-sinsa.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		21080FEB259D81860083C7C9 /* スケート審査.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "スケート審査.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		21080FEE259D81860083C7C9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		21080FF0259D81860083C7C9 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		21080FF2259D81860083C7C9 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -24,6 +33,15 @@
 		21080FF7259D81890083C7C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		21080FFA259D81890083C7C9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		21080FFC259D81890083C7C9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		21117018259DB3BD0030B0C9 /* NewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewViewController.swift; sourceTree = "<group>"; };
+		2121B29B25A54BAE0033F86B /* AutoSinsaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoSinsaViewController.swift; sourceTree = "<group>"; };
+		2121B2A125A54F920033F86B /* VisionObjectRecognitionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VisionObjectRecognitionViewController.swift; sourceTree = "<group>"; };
+		21C28B37259EF78000A321E1 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		21C28B3D259F368100A321E1 /* Stroke-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Stroke-Bold.otf"; sourceTree = "<group>"; };
+		21C28B40259F3D4300A321E1 /* PointViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointViewController.swift; sourceTree = "<group>"; };
+		21C28B43259F424100A321E1 /* RankViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankViewController.swift; sourceTree = "<group>"; };
+		21C28B4625A0722F00A321E1 /* SelectSeibetuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectSeibetuViewController.swift; sourceTree = "<group>"; };
+		21E8425325A1B1E9003E8945 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -48,7 +66,7 @@
 		21080FEC259D81860083C7C9 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				21080FEB259D81860083C7C9 /* Skate-sinsa.app */,
+				21080FEB259D81860083C7C9 /* スケート審査.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -59,6 +77,15 @@
 				21080FEE259D81860083C7C9 /* AppDelegate.swift */,
 				21080FF0259D81860083C7C9 /* SceneDelegate.swift */,
 				21080FF2259D81860083C7C9 /* ViewController.swift */,
+				21C28B40259F3D4300A321E1 /* PointViewController.swift */,
+				21C28B43259F424100A321E1 /* RankViewController.swift */,
+				21117018259DB3BD0030B0C9 /* NewViewController.swift */,
+				21C28B37259EF78000A321E1 /* HomeViewController.swift */,
+				21E8425325A1B1E9003E8945 /* SettingsViewController.swift */,
+				2121B29B25A54BAE0033F86B /* AutoSinsaViewController.swift */,
+				2121B2A125A54F920033F86B /* VisionObjectRecognitionViewController.swift */,
+				21C28B4625A0722F00A321E1 /* SelectSeibetuViewController.swift */,
+				21C28B3D259F368100A321E1 /* Stroke-Bold.otf */,
 				21080FF4259D81860083C7C9 /* Main.storyboard */,
 				21080FF7259D81890083C7C9 /* Assets.xcassets */,
 				21080FF9259D81890083C7C9 /* LaunchScreen.storyboard */,
@@ -70,9 +97,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		21080FEA259D81860083C7C9 /* Skate-sinsa */ = {
+		21080FEA259D81860083C7C9 /* スケート審査 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 21080FFF259D81890083C7C9 /* Build configuration list for PBXNativeTarget "Skate-sinsa" */;
+			buildConfigurationList = 21080FFF259D81890083C7C9 /* Build configuration list for PBXNativeTarget "スケート審査" */;
 			buildPhases = (
 				21080FE7259D81860083C7C9 /* Sources */,
 				21080FE8259D81860083C7C9 /* Frameworks */,
@@ -82,9 +109,9 @@
 			);
 			dependencies = (
 			);
-			name = "Skate-sinsa";
+			name = "スケート審査";
 			productName = "Skate-sinsa";
-			productReference = 21080FEB259D81860083C7C9 /* Skate-sinsa.app */;
+			productReference = 21080FEB259D81860083C7C9 /* スケート審査.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -114,7 +141,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				21080FEA259D81860083C7C9 /* Skate-sinsa */,
+				21080FEA259D81860083C7C9 /* スケート審査 */,
 			);
 		};
 /* End PBXProject section */
@@ -124,6 +151,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				21C28B3E259F368100A321E1 /* Stroke-Bold.otf in Resources */,
 				21080FFB259D81890083C7C9 /* LaunchScreen.storyboard in Resources */,
 				21080FF8259D81890083C7C9 /* Assets.xcassets in Resources */,
 				21080FF6259D81860083C7C9 /* Main.storyboard in Resources */,
@@ -137,9 +165,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				21C28B4725A0722F00A321E1 /* SelectSeibetuViewController.swift in Sources */,
 				21080FF3259D81860083C7C9 /* ViewController.swift in Sources */,
+				21E8425425A1B1E9003E8945 /* SettingsViewController.swift in Sources */,
+				21C28B44259F424100A321E1 /* RankViewController.swift in Sources */,
+				2121B29C25A54BAE0033F86B /* AutoSinsaViewController.swift in Sources */,
+				21117019259DB3BD0030B0C9 /* NewViewController.swift in Sources */,
 				21080FEF259D81860083C7C9 /* AppDelegate.swift in Sources */,
 				21080FF1259D81860083C7C9 /* SceneDelegate.swift in Sources */,
+				21C28B41259F3D4300A321E1 /* PointViewController.swift in Sources */,
+				2121B2A225A54F920033F86B /* VisionObjectRecognitionViewController.swift in Sources */,
+				21C28B38259EF78000A321E1 /* HomeViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -289,6 +325,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				INFOPLIST_FILE = "Skate-sinsa/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -296,7 +333,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "shuntar.Skate-sinsa";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Debug;
 		};
@@ -308,6 +345,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				INFOPLIST_FILE = "Skate-sinsa/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -315,7 +353,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "shuntar.Skate-sinsa";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Release;
 		};
@@ -331,7 +369,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		21080FFF259D81890083C7C9 /* Build configuration list for PBXNativeTarget "Skate-sinsa" */ = {
+		21080FFF259D81890083C7C9 /* Build configuration list for PBXNativeTarget "スケート審査" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				21081000259D81890083C7C9 /* Debug */,
